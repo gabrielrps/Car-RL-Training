@@ -1,0 +1,23 @@
+# ── Core ML ──────────────────────────────────────────────────────────────────
+# Instale PyTorch primeiro em https://pytorch.org/get-started/locally/
+# Exemplo com CUDA 12.1:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# Sem GPU (CPU only):
+#   pip install torch torchvision
+torch>=2.1.0
+torchvision>=0.16.0
+
+# ── Gymnasium + CarRacing ─────────────────────────────────────────────────────
+gymnasium[box2d]>=0.29.0   # inclui CarRacing-v3, LunarLander, etc.
+
+# ── Visão / pré-processamento ─────────────────────────────────────────────────
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# ── Logging & visualização ────────────────────────────────────────────────────
+tensorboard>=2.14.0
+matplotlib>=3.7.0
+
+# ── Utilidades ────────────────────────────────────────────────────────────────
+tqdm>=4.65.0
